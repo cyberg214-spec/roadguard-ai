@@ -1,0 +1,32 @@
+﻿# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+env/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# Outputs (large / generated)
+outputs/recordings/*.mp4
+outputs/evidence/*.jpg
+outputs/hazards_*.csv
+outputs/shared_hazards.json
+
+# User data
+users.json
+profiles.json
+assets/profiles/*
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# PyTorch / CUDA cache
+*.cache
+
+runs/

@@ -1,0 +1,9 @@
+path: C:/Users/cyber/Desktop/project/ROADGUARD-AI/data/rdd2022_yolo
+train: images/train
+val: images/val
+
+names:
+  0: D00-LongitudinalCrack
+  1: D10-TransverseCrack
+  2: D20-AlligatorCrack
+  3: D40-Pothole
